@@ -1,4 +1,4 @@
-[![Website](https://img.shields.io/badge/Website-SoulfulSoft-navy)](https://soulfulsoft.github.io)
+[![Website](https://img.shields.io/badge/Github-SoulfulSoft-navy?logo=github)](https://soulfulsoft.github.io)
 [![Google Play](https://img.shields.io/badge/Google_Play-Apps-brightgreen?logo=googleplay)](https://play.google.com/store/apps/developer?id=jima3)
 [![note](https://img.shields.io/badge/note-Blog-41C9B4?logo=note)](https://note.com/soulfulsoft)
 [![X](https://img.shields.io/badge/x-SoulfulSoft-black?logo=x)](https://x.com/soulfulsoft)
